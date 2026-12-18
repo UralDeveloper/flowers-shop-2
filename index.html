@@ -9,22 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<!-- WP: Header (часть шаблона). Меню — Navigation, корзина/аккаунт — блоки WooCommerce -->
-<div class="ticker"><div id="tk"></div></div>
-<header class="header" id="header">
-  <nav class="nav-l" id="menu">
-    <a href="#catalog">Каталог</a><a href="#cats">Категории</a><a href="#sale">Акции</a><a href="#exclusive">Эксклюзив</a><a href="#faq">Доставка</a>
-  </nav>
-  <a class="logo" href="#top">Atelier <i>Flora</i></a>
-  <div class="tools">
-    <a class="phone" href="tel:+79227001659">+7 (922) 700-16-59</a>
-    <button class="ib" aria-label="Избранное" data-ico="heart"></button>
-    <button class="ib cart" id="cartBtn" aria-label="Корзина"><span data-ico="bag"></span><b id="cartCount">0</b></button>
-    <button class="ib burger" id="burger" aria-label="Меню"><span></span></button>
-  </div>
-</header>
+<body data-page="home">
 
 <main id="top">
 <!-- WP: Cover (видео-фон) -->
@@ -35,7 +20,7 @@
     <p class="kicker">Доставка цветов в день заказа</p>
     <h1>Цветы, которые<br>говорят <i>вместо слов</i></h1>
     <p class="sub">Свежие букеты от флористов — привезём за 2 часа по городу и области.</p>
-    <div class="hero-cta"><a class="btn" href="#catalog">Выбрать букет</a><a class="btn line" href="#exclusive">Эксклюзивный букет</a></div>
+    <div class="hero-cta"><a class="btn" href="catalog.html">Выбрать букет</a><a class="btn line" href="#exclusive">Эксклюзивный букет</a></div>
   </div>
   <form class="check" id="check">
     <label>Адрес доставки<input placeholder="Улица, дом" required></label>
@@ -57,6 +42,7 @@
   <div class="wrap">
     <div class="head split reveal"><div><p class="eyebrow">Каталог</p><h2>Популярные букеты</h2></div><div class="tabs" id="tabs"></div></div>
     <ul class="products" id="grid"></ul>
+    <p class="more"><a class="btn" href="catalog.html">Весь каталог</a></p>
   </div>
 </section>
 
@@ -69,7 +55,7 @@
       <h2>Букет, которого <i>нет ни у кого</i></h2>
       <p class="muted">Расскажите о человеке и поводе — флорист соберёт композицию ручной работы. Согласуем эскиз и состав до оплаты.</p>
       <ul class="ticks"><li>Индивидуальный подбор цветов и упаковки</li><li>Фото готового букета перед доставкой</li><li>Открытка с вашим текстом — бесплатно</li></ul>
-      <a class="btn" href="#faq">Заказать эксклюзив</a>
+      <a class="btn" href="contacts.html#form">Заказать эксклюзив</a>
     </div>
   </div>
 </section>
@@ -79,9 +65,10 @@
   <div class="wrap">
     <div class="sale-head reveal">
       <div><p class="eyebrow gold">Flash sale</p><h2>Премиум-букеты со скидкой</h2><p class="muted2">Предложение действует до конца таймера</p></div>
-      <div class="count" id="count"><div><b>00</b><small>дн</small></div><div><b>00</b><small>час</small></div><div><b>00</b><small>мин</small></div><div><b>00</b><small>сек</small></div></div>
+      <div class="count" id="count" role="timer"><div><b>00</b><small>дн</small></div><div><b>00</b><small>час</small></div><div><b>00</b><small>мин</small></div><div><b>00</b><small>сек</small></div></div>
     </div>
     <ul class="products dark-cards" id="saleGrid"></ul>
+    <p class="more"><a class="btn line" href="sale.html">Все акции</a></p>
   </div>
 </section>
 
@@ -101,8 +88,8 @@
 <!-- WP: Group (два баннера) -->
 <section class="sec tight">
   <div class="wrap offers">
-    <article class="offer reveal" style="--bg:url(media/pastel-roses.jpg)"><div><p class="eyebrow gold">Новым клиентам</p><h3>Скидка 10% на первую покупку</h3><a class="btn sm" href="#catalog">Выбрать</a></div></article>
-    <article class="offer reveal" style="--bg:url(media/dahlia-peony.jpg)"><div><p class="eyebrow gold">Сюрприз</p><h3>Подарок ко второй покупке</h3><a class="btn sm" href="#catalog">Узнать</a></div></article>
+    <article class="offer reveal" style="--bg:url(media/pastel-roses.jpg)"><div><p class="eyebrow gold">Новым клиентам</p><h3>Скидка 10% на первую покупку</h3><a class="btn sm" href="catalog.html">Выбрать</a></div></article>
+    <article class="offer reveal" style="--bg:url(media/dahlia-peony.jpg)"><div><p class="eyebrow gold">Сюрприз</p><h3>Подарок ко второй покупке</h3><a class="btn sm" href="sale.html#offers">Узнать</a></div></article>
   </div>
 </section>
 
@@ -126,25 +113,15 @@
       <details><summary>Можно ли выбрать точное время?</summary><p>Да, при оформлении выберите интервал — мы привезём в течение него.</p></details>
       <details><summary>Что, если получателя нет дома?</summary><p>Свяжемся с вами и получателем, при необходимости — перенесём доставку.</p></details>
       <details><summary>Какие способы оплаты?</summary><p>Картой онлайн, СБП и наличными курьеру.</p></details>
+      <p class="more left"><a class="alink" href="delivery.html">Подробнее о доставке и возврате →</a></p>
     </div>
     <form class="form reveal" id="leadForm"><h3>Остались вопросы?</h3><p>Оставьте номер — перезвоним в течение 15 минут.</p><label>Имя<input required placeholder="Как к вам обращаться"></label><label>Телефон<input type="tel" required placeholder="+7"></label><button class="btn full">Перезвоните мне</button><p class="note" id="note"></p></form>
   </div>
 </section>
 </main>
 
-<!-- WP: Footer -->
-<footer class="footer">
-  <div class="wrap fg">
-    <div><a class="logo" href="#top">Atelier <i>Flora</i></a><p>Челябинск · ежедневно 8:00–20:00<br>+7 (922) 700-16-59</p></div>
-    <div><h5>Магазин</h5><a href="#catalog">Каталог</a><a href="#sale">Акции</a><a href="#new">Новинки</a></div>
-    <div><h5>Клиентам</h5><a href="#faq">Доставка</a><a href="#faq">Оплата</a><a href="#exclusive">Эксклюзив</a></div>
-  </div>
-  <div class="wrap credits"><details><summary>Источники фото и видео (Wikimedia Commons)</summary><ul id="credits"></ul></details><p>Демо-макет. Цены, товары и тексты условные.</p></div>
-</footer>
-
-<div class="overlay" id="overlay"></div>
-<aside class="drawer"><div class="dh"><h3>Корзина</h3><button id="closeCart" aria-label="Закрыть">×</button></div><div class="db" id="cartItems"></div><div class="df"><div class="total"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="btn full" id="checkout">Оформить заказ</button></div></aside>
-<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="shared.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

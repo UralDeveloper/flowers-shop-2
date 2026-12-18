@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каталог букетов — Atelier Flora</title>
+<meta name="description" content="Розы, пионы, тюльпаны, композиции и свадебные букеты с доставкой по Челябинску.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+<main>
+<!-- WP: Archive Title + Breadcrumbs -->
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><span id="crumbCat" aria-current="page">Все букеты</span></nav><h1 id="pageTitle">Каталог букетов</h1><p class="muted">Свежие букеты и композиции от флористов — доставим от 2 часов.</p></div></section>
+<!-- WP: Product Collection + Product Filters -->
+<section class="sec tight-top"><div class="wrap cat-layout">
+<button class="btn ghost fl-toggle" id="flToggle" aria-expanded="false" aria-controls="filters">Фильтры</button>
+<aside class="filters" id="filters" aria-label="Фильтры">
+<h2>Категория</h2><div class="chips-col" id="catList"></div>
+<h2>Цена, ₽</h2><div class="two"><label class="sr" for="pMin">От</label><input id="pMin" type="number" min="0" step="100" placeholder="от"><label class="sr" for="pMax">До</label><input id="pMax" type="number" min="0" step="100" placeholder="до"></div>
+<h2>Показать</h2><label class="chk"><input type="checkbox" id="fStock"> Только в наличии</label><label class="chk"><input type="checkbox" id="fSale"> Со скидкой</label>
+<button class="btn ghost full" id="fReset">Сбросить фильтры</button>
+</aside>
+<div class="results"><div class="bar"><p id="total" aria-live="polite"></p><div id="qChip"></div><label class="sortl">Сортировка<select id="sort"><option value="pop">По популярности</option><option value="new">Новинки</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="disc">По размеру скидки</option></select></label></div>
+<ul class="products" id="list"></ul>
+<div id="none" hidden><div class="empty-state"><span data-ico="search"></span><h3>Ничего не найдено</h3><p>Попробуйте изменить фильтры или поисковый запрос.</p><button class="btn" id="noneReset">Сбросить фильтры</button></div></div>
+<p class="more"><button class="btn" id="moreBtn">Показать ещё</button></p></div>
+</div></section></main>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

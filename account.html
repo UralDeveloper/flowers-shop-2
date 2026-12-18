@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Личный кабинет — Atelier Flora</title>
+<meta name="description" content="Вход и регистрация в Atelier Flora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="account">
+<main>
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-current="page">Аккаунт</span></nav><h1>Личный кабинет</h1><p class='muted'>Сохраняйте избранное и быстрее оформляйте заказы.</p></div></section>
+<!-- WP: Customer Account (WooCommerce My Account) -->
+<section class="sec tight-top"><div class="wrap narrow"><div class="auth" id="authBox"><div class="atabs" role="tablist"><button class="atab on" role="tab" data-t="login" aria-selected="true" id="tLogin">Вход</button><button class="atab" role="tab" data-t="reg" aria-selected="false" id="tReg">Регистрация</button></div>
+<form id="loginForm" role="tabpanel" aria-labelledby="tLogin"><label>Email<input id="liMail" type="email" required autocomplete="email" placeholder="name@mail.ru"></label><label>Пароль<input type="password" required autocomplete="current-password" minlength="4" placeholder="Ваш пароль"></label><button class="btn full">Войти</button><p class="note-s">Демо-режим: данные нигде не сохраняются и не отправляются.</p></form>
+<form id="regForm" role="tabpanel" aria-labelledby="tReg" hidden><label>Имя<input id="rgName" required autocomplete="name" placeholder="Как к вам обращаться"></label><label>Email<input type="email" required autocomplete="email" placeholder="name@mail.ru"></label><label>Пароль<input type="password" required autocomplete="new-password" minlength="6" placeholder="Не короче 6 символов"></label><label class="chk"><input type="checkbox" required> Согласен на обработку персональных данных</label><button class="btn full">Создать аккаунт</button></form></div>
+<div class="cabinet" id="cabinet" hidden><div class="mono" aria-hidden="true">✿</div><h2>Здравствуйте, <span id="cabName"></span>!</h2><p class="muted">Вы вошли в демо-аккаунт.</p><div class="hero-cta"><a class="btn" href="favorites.html">Избранное</a><a class="btn ghost" href="cart.html">Корзина</a><button class="btn ghost" id="logout">Выйти</button></div></div></div></section></main>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>
