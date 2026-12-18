@@ -12,17 +12,24 @@
 <body data-page="home">
 
 <main id="top">
-<!-- WP: Cover (видео-фон) -->
+<!-- WP: Cover / Columns (текст + медиа) -->
 <section class="hero">
-  <video class="hero-video" autoplay muted loop playsinline poster="media/red-rose.jpg"><source src="media/rose-bloom.webm" type="video/webm"></video>
-  <div class="hero-shade"></div>
-  <div class="hero-in">
-    <p class="kicker">Доставка цветов в день заказа</p>
-    <h1>Цветы, которые<br>говорят <i>вместо слов</i></h1>
-    <p class="sub">Свежие букеты от флористов — привезём за 2 часа по городу и области.</p>
-    <div class="hero-cta"><a class="btn" href="catalog.html">Выбрать букет</a><a class="btn line" href="#exclusive">Эксклюзивный букет</a></div>
+  <div class="wrap hero-grid">
+    <div class="hero-in">
+      <p class="kicker">Доставка цветов в день заказа</p>
+      <h1>Цветы, которые говорят <i>вместо слов</i></h1>
+      <p class="sub">Свежие букеты от флористов — привезём за 2 часа по городу и области.</p>
+      <div class="hero-cta"><a class="btn" href="catalog.html">Выбрать букет</a><a class="btn ghost" href="#exclusive">Эксклюзивный букет</a></div>
+      <ul class="trust"><li><b>4,9</b><span>оценка клиентов</span></li><li><b>2 ч</b><span>срочная доставка</span></li><li><b>14 дней</b><span>свежести в вазе</span></li></ul>
+    </div>
+    <div class="hero-art">
+      <div class="h-main"><video autoplay muted loop playsinline poster="media/red-rose.jpg"><source src="media/rose-bloom.webm" type="video/webm"></video></div>
+      <div class="h-side"><img src="media/pastel-roses.jpg" alt="Пастельные розы"></div>
+      <a class="h-card" href="product.html?id=1"><img src="media/red-rose.jpg" alt=""><div><small>Хит недели</small><b>Алая страсть</b><span>4 420 ₽ <s>5 200 ₽</s></span></div></a>
+      <div class="h-badge"><b>2</b><span>часа<br>доставка</span></div>
+    </div>
   </div>
-  <form class="check" id="check">
+  <form class="check wrap" id="check">
     <label>Адрес доставки<input placeholder="Улица, дом" required></label>
     <label>Когда<select><option>Сегодня, в течение 2 часов</option><option>Сегодня вечером</option><option>Завтра утром</option></select></label>
     <button class="btn">Проверить доставку</button>
